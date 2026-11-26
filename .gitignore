@@ -1,0 +1,17 @@
+# Compiled files
+*.class
+out/
+bin/
+target/
+
+# Saved player data (usernames and passwords)
+resources/
+player.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
